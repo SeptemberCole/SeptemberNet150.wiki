@@ -10,3 +10,4 @@ Problems Encountered:
 Useful Info:
 * Use notepad to keep track of IPs in Packet Tracer
 * Simulation Mode allows for packet routes to be visualized, helping in error identification
+* Router connection was made by assigning the IP address of the relevant port as the PC's default gateway.
